@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Giacomo Cordella</title>
+  <meta name="description" content="Projects, research, music, photos and videos by Giacomo Cordella: AI, robotics and everything around them.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://jackcordella.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Giacomo Cordella">
+  <meta property="og:description" content="Projects, research, music, photos and videos: AI, robotics and everything around them.">
+  <meta property="og:url" content="https://jackcordella.github.io/">
+  <meta property="og:image" content="https://jackcordella.github.io/assets/preview.jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Giacomo Cordella's name in the middle of a ring of 3D models: a brain, a robotic arm, a filing cabinet, a guitar and a camera">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/MonaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="modulepreload" href="vendor/three.min.js">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-view="home">
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <header>
+    <a id="back" href="#/">Back</a>
+    <div id="title" hidden aria-live="polite"><h2></h2><p></p></div>
+  </header>
+
+  <main id="home">
+    <h1></h1>
+    <nav aria-label="Categories"></nav>
+  </main>
+
+  <div id="orbits"></div>
+
+  <aside id="panel" inert></aside>
+
+  <section id="list" aria-label="Everything as a list" hidden><div class="inner"></div></section>
+
+  <footer>
+    <div id="social"></div>
+    <a id="to-list" href="#/list">View as list</a>
+  </footer>
+
+  <noscript>
+    <div class="nojs">
+      <h1>Giacomo Cordella</h1>
+      <p>This site needs JavaScript. You can find my work on <a href="https://github.com/JackCordella">GitHub</a> and my videos on <a href="https://www.youtube.com/@jackcordella3006">YouTube</a>.</p>
+    </div>
+  </noscript>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
